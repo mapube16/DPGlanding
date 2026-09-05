@@ -40,8 +40,8 @@ export default function Page() {
             <a className="btn btn--green" href="#contacto">
               Solicitar asesoría
             </a>
-            <a className="btn btn--ghost-blue" href={`tel:${NAP.phone}`}>
-              Llamar {NAP.phoneDisplay}
+            <a className="btn btn--ghost-blue" href={NAP.whatsapp} target="_blank" rel="noopener noreferrer">
+              WhatsApp {NAP.phoneDisplay}
             </a>
           </div>
         </header>

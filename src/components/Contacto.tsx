@@ -129,7 +129,9 @@ export default function Contacto({ svgAsesor }: { svgAsesor: string }) {
             protege.
           </p>
           <p className={s.direct}>
-            <a href={`tel:${NAP.phone}`}>Llamar {NAP.phoneDisplay}</a>
+            <a href={NAP.whatsapp} target="_blank" rel="noopener noreferrer">
+              WhatsApp {NAP.phoneDisplay}
+            </a>
             <a href={`mailto:${NAP.email}`}>{NAP.email}</a>
             <a href={NAP.googleMapsUrl} target="_blank" rel="noopener noreferrer">
               {NAP.street}, {NAP.city}

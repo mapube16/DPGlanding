@@ -77,7 +77,9 @@ export default function Page() {
               <div>
                 <dt>Contacto</dt>
                 <dd>
-                  <a href={`tel:${NAP.phone}`}>{NAP.phoneDisplay}</a> ·{' '}
+                  <a href={NAP.whatsapp} target="_blank" rel="noopener noreferrer">
+                    {NAP.phoneDisplay}
+                  </a> ·{' '}
                   <a href={`mailto:${NAP.email}`}>{NAP.email}</a>
                 </dd>
               </div>

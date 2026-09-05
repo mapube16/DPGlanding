@@ -57,7 +57,9 @@ export default function ProductoPage({ product }: { product: Product }) {
           </div>
           <p className={s.respaldo}>
             <Badge className={s.badgeInline} partes={product.badge} /> · Comparamos {BRAND.insurersCount}+ aseguradoras ·{' '}
-            <a href={`tel:${NAP.phone}`}>Llamar {NAP.phoneDisplay}</a>
+            <a href={NAP.whatsapp} target="_blank" rel="noopener noreferrer">
+              WhatsApp {NAP.phoneDisplay}
+            </a>
           </p>
         </header>
 

@@ -31,7 +31,9 @@ export const NAP = {
   googleBusinessUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJWd1bevz0OI4RE3d_C79jWCs',
   googleWriteReviewUrl: 'https://search.google.com/local/writereview?placeid=ChIJWd1bevz0OI4RE3d_C79jWCs',
   instagram: 'https://www.instagram.com/dpg_seguros/',
-  whatsapp: 'https://api.whatsapp.com/send/?phone=%2B5763470078&type=phone_number&app_absent=0',
+  // Mismo número que se muestra en la página: si el visitante ve un número y
+  // al pulsarlo le abre un chat con otro, se pierde la confianza.
+  whatsapp: 'https://api.whatsapp.com/send/?phone=%2B573108813559&type=phone_number&app_absent=0',
 } as const
 
 export const BRAND = {
