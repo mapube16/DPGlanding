@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/sitio", "destination": "/", "type": 301 },
+    { "source": "/sitio/**", "destination": "/", "type": 301 }
+  ]
+}
