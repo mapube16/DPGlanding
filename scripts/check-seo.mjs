@@ -141,8 +141,10 @@ for (const file of paginas) {
   }
 
   // --- Teléfono pulsable en móvil ---
+  // El contacto de DPG es por WhatsApp (4c8d81c): cuenta igual que un tel:.
   if (/href="tel:/.test(h)) ok('teléfono pulsable (tel:)')
-  else fail('sin enlace tel:')
+  else if (/href="https:\/\/(api\.whatsapp\.com|wa\.me)\//.test(h)) ok('teléfono pulsable (WhatsApp)')
+  else fail('sin enlace tel: ni WhatsApp')
 
   // --- CTA presente (las páginas legales quedan exentas) ---
   const legal = ruta.includes('politica') || ruta.includes('terminos')
